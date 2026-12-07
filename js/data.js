@@ -1,0 +1,41 @@
+window.FatiasData = {
+  categories: ["Todos", "Bolos caseiros", "Bolos recheados", "Tortas", "Doces"],
+  products: [
+    { id: "milho", name: "Bolo de Milho", price: 28, kind: "citrus", category: "Bolos caseiros", description: "Bolo de milho cremoso, com gostinho de casa de vó.", image: "assets/images/products/bolo-de-milho.jpg" },
+    { id: "vulcao", name: "Bolo Vulcão Brigadeiro", price: 35, kind: "chocolate", category: "Bolos recheados", description: "Massa fofinha de chocolate com cobertura generosa de brigadeiro gourmet.", image: "assets/images/products/bolo-vulcao-brigadeiro.jpg" },
+    { id: "holandesa", name: "Torta Holandesa", price: 42, kind: "cream", category: "Tortas", description: "Uma camada cremosa, chocolate e biscoito crocante.", image: "assets/images/products/torta-holandesa.jpg" },
+    { id: "cenoura", name: "Bolo de Cenoura", price: 30, kind: "citrus", category: "Bolos caseiros", description: "Massa macia de cenoura com cobertura de chocolate.", image: "assets/images/products/bolo-de-cenoura.jpg" },
+    { id: "ninho", name: "Bolo de Ninho com Morango", price: 39, kind: "berry", category: "Bolos recheados", description: "Creme de leite Ninho e morangos fresquinhos.", image: "assets/images/products/bolo-ninho-morango.jpg" },
+    { id: "brigadeiros", name: "Docinhos de Brigadeiro", price: 24, kind: "candy", category: "Doces", description: "Caixinha com seis brigadeiros feitos à mão.", image: "assets/images/products/docinhos-brigadeiro.jpg" },
+  ],
+  slides: [
+    {
+      eyebrow: "O queridinho da casa",
+      title: "Bolos caseiros feitos com amor!",
+      description: "Receitas especiais para deixar seu dia mais gostoso.",
+      image: "assets/images/banners/bolos-caseiros.jpg",
+      alt: "Bolos caseiros feitos na Fatias do Sol",
+      imageLabel: "Foto de bolos caseiros",
+      category: "Bolos caseiros",
+    },
+    {
+      eyebrow: "Um carinho em forma de bolo",
+      title: "Brigadeiro em cada pedacinho.",
+      description: "Massa fofinha e cobertura generosa de brigadeiro gourmet.",
+      image: "assets/images/banners/bolo-vulcao-brigadeiro.jpg",
+      alt: "Bolo vulcão de brigadeiro",
+      imageLabel: "Foto do bolo vulcão",
+      category: "Bolos recheados",
+    },
+    {
+      eyebrow: "Feita para compartilhar",
+      title: "Uma fatia de torta, por favor!",
+      description: "Sobremesas cremosas preparadas com ingredientes fresquinhos.",
+      image: "assets/images/banners/tortas.jpg",
+      alt: "Tortas e sobremesas da Fatias do Sol",
+      imageLabel: "Foto de tortas",
+      category: "Tortas",
+    },
+  ],
+  orderImage: "assets/images/illustrations/pedido-confirmado.png",
+};

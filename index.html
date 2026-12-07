@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#fff9eb" />
+    <meta
+      name="description"
+      content="Bolos caseiros feitos com amor. Escolha seu favorito na Fatias do Sol."
+    />
+    <title>Fatias do Sol — bolos feitos com amor</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="site-header">
+        <button class="user-chip" data-action="profile">
+          <span class="user-avatar" aria-hidden="true">U</span>
+          <span>User</span>
+        </button>
+        <button class="brand" data-action="home" aria-label="Fatias do Sol, início">
+          <span class="brand-mark" aria-hidden="true">✦</span>
+          <span>Fatias <span>do Sol</span></span>
+        </button>
+        <label class="search-box" id="searchBox">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 4.5 4.5"></path></svg>
+          <input id="searchInput" type="search" placeholder="O que vai adoçar seu dia?" aria-label="Buscar bolos" />
+        </label>
+        <div class="header-actions">
+          <button class="icon-button favorite-toggle" data-action="favorites" aria-label="Mostrar favoritos">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 8.8c0 5.2-8.8 10.1-8.8 10.1S3.2 14 3.2 8.8a4.5 4.5 0 0 1 8.1-2.7.9.9 0 0 0 1.4 0 4.5 4.5 0 0 1 8.1 2.7Z"></path></svg>
+          </button>
+          <button class="cart-header" data-action="cart" aria-label="Abrir carrinho">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.1 11.1a2 2 0 0 0 2 1.6h8.8a2 2 0 0 0 2-1.6L21 8H6"></path><path d="M9 20h.01M18 20h.01M10 8V5a2 2 0 1 1 4 0v3"></path></svg>
+            <span>Carrinho</span>
+            <b id="cartCount">0</b>
+          </button>
+        </div>
+      </header>
+
+      <main id="mainContent" tabindex="-1"></main>
+
+      <nav class="mobile-nav" aria-label="Navegação principal">
+        <button data-action="home" class="nav-item is-active">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1Z"></path></svg>
+          <span>Início</span>
+        </button>
+        <button data-action="search-focus" class="nav-item">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 4.5 4.5"></path></svg>
+          <span>Buscar</span>
+        </button>
+        <button data-action="favorites" class="nav-item">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 8.8c0 5.2-8.8 10.1-8.8 10.1S3.2 14 3.2 8.8a4.5 4.5 0 0 1 8.1-2.7.9.9 0 0 0 1.4 0 4.5 4.5 0 0 1 8.1 2.7Z"></path></svg>
+          <span>Favoritos</span>
+        </button>
+        <button data-action="profile" class="nav-item">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4.5 21a7.5 7.5 0 0 1 15 0"></path></svg>
+          <span>Perfil</span>
+        </button>
+      </nav>
+    </div>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="js/data.js"></script>
+    <script src="js/components.js"></script>
+    <script src="js/pages/home.js"></script>
+    <script src="js/pages/detail.js"></script>
+    <script src="js/pages/cart.js"></script>
+    <script src="js/pages/success.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>
